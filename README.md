@@ -100,5 +100,5 @@ php artisan test
 
 ---
 
-**Developed with excellence by Samuel Ekra.**
-**Développé avec excellence par Samuel Ekra.**
+**Developed  by Samuel Ekra.**
+**Développé  par Samuel Ekra.**
